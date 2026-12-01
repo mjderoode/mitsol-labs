@@ -34,7 +34,12 @@
         "forms",
         "templates",
         "static-caching",
-        "claude-code"
+        "claude-code",
+        "claude-code-plugin",
+        "agent-skills",
+        "ai-development",
+        "page-builder",
+        "statamic-6"
       ]
     }
   ]
