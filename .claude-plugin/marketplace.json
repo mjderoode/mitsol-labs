@@ -15,7 +15,7 @@
         "url": "https://github.com/mjderoode/statamic-kit.git",
         "ref": "main"
       },
-      "description": "All-in-one Statamic toolkit: creates blueprints, fieldsets, collections, page-builder blocks, forms and user roles following your project's own patterns, and reviews Antlers and Blade templates.",
+      "description": "Build and maintain Statamic sites: blueprints, forms, page templates, caching and PHP extensions that follow your site's conventions, with a template reviewer and automatic checks.",
       "category": "development",
       "author": {
         "name": "Mitchell de Roode",
@@ -24,7 +24,18 @@
       "homepage": "https://github.com/mjderoode/statamic-kit",
       "repository": "https://github.com/mjderoode/statamic-kit",
       "license": "MIT",
-      "keywords": ["statamic", "laravel", "cms", "antlers", "blade", "blueprints"]
+      "keywords": [
+        "statamic",
+        "laravel",
+        "cms",
+        "antlers",
+        "blade",
+        "blueprints",
+        "forms",
+        "templates",
+        "static-caching",
+        "claude-code"
+      ]
     }
   ]
 }

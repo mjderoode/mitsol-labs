@@ -1,53 +1,41 @@
 # mitsol-labs
 
-Mitsol's plugin marketplace for [Claude Code](https://code.claude.com).
+A plugin marketplace for [Claude Code](https://code.claude.com): practical
+tooling for web development.
 
 ## Plugins
 
 | Plugin | What it does |
 |---|---|
-| [statamic-kit](https://github.com/mjderoode/statamic-kit) | All-in-one Statamic toolkit: blueprints, fieldsets, collections, page-builder blocks, forms and user roles that follow your project's own patterns, plus a review of Antlers and Blade templates. |
+| [statamic-kit](https://github.com/mjderoode/statamic-kit) | Build and maintain Statamic sites: blueprints, forms, page templates, caching and PHP extensions that follow your site's conventions, with a template reviewer and automatic checks. |
 
 ## Install
 
-In a Claude Code session, add the marketplace and install a plugin:
+Add the marketplace once, then install any plugin from it by name:
 
-```
+```text
 /plugin marketplace add mjderoode/mitsol-labs
-/plugin install statamic-kit@mitsol-labs
+/plugin install <plugin>@mitsol-labs
 ```
 
-Or from your shell:
+Or from your terminal:
 
-```sh
+```bash
 claude plugin marketplace add mjderoode/mitsol-labs
-claude plugin install statamic-kit@mitsol-labs
+claude plugin install <plugin>@mitsol-labs
 ```
-
-The marketplace and its plugins are public, so no GitHub account or SSH key is
-needed.
 
 ## Updates
 
-Auto-update is off by default for third-party marketplaces. Turn it on under
-**Marketplaces** in `/plugin`, or update by hand:
+Claude Code doesn't auto-update third-party marketplaces by default. Turn it
+on in `/plugin` → **Marketplaces** → `mitsol-labs`, or update by hand:
 
-```
+```text
 /plugin marketplace update mitsol-labs
 ```
 
-## Layout
-
-Each plugin lives in its own repository; this repo only holds the catalog in
-`.claude-plugin/marketplace.json`. Plugin versions are set in each plugin's own
-`plugin.json`, not in the catalog.
-
-## Development
-
-```sh
-claude plugin validate .
-claude plugin marketplace add ./      # try it locally before pushing
-```
+Each plugin lives in its own repository; see its README and changelog for
+details.
 
 ## License
 
